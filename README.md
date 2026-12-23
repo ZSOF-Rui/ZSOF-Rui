@@ -7,11 +7,7 @@
 **本地工具**
 
 - [SuperReader · 卡阅](https://github.com/ZSOF-Rui/SuperReader)：只读 NFC 读卡工具，支持交通卡、PBOC / EMV 银行卡与部分 ICAO 电子证件；提供 Android 与 Windows 版本，读卡与解析均在本机完成。
-- [ShutdownTimer · 到点下班](https://github.com/ZSOF-Rui/ShutdownTimer)：跨平台定时关机工具，支持指定时刻与周期定时、关机前提醒、开机自启及自动更新。
 
-**Web 与游戏**
-
-- [FireBlocks · 炎块](https://github.com/ZSOF-Rui/fireblocks)：以火焰为主题的现代俄罗斯方块游戏，支持云端排行榜、真人实时匹配与跨网络房间。
 
 **运维**
 
