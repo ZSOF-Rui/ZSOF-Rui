@@ -19,7 +19,7 @@
 **运维**
 
 - [RouterOps](https://github.com/ZSOF-Rui/RouterOps)：纯 Shell 实现的 OpenWrt 运维守护套件，提供 Wi-Fi 信道自动优化、设备守护、看门狗自愈、邮件告警与重试、周报等功能。
-- 其他实践：OpenWrt 刷机与配置、Windows 系统维护、网络故障排查与自动化脚本。
+- 其他实践：Windows / Linux 系统维护、硬件运维
 
 ## 联系
 
