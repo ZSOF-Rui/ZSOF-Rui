@@ -10,7 +10,7 @@
 **交通数据**
 
 - [HSBus · 黄山公交](https://github.com/ZSOF-Rui/hsbus-huangshan)：聚合黄山市多家公交公司的实时查询服务，提供统一接口、实时看板、线路总览与地图。
-- [HF-Metro](https://github.com/ZSOF-Rui/HF-Metro)：合肥轨道线网行车看板 · 站场图、运行图、到发时刻与 PIS 接入
+- [HF-Metro · 合肥轨道](https://github.com/ZSOF-Rui/HF-Metro)：合肥轨道线网行车看板 · 站场图、运行图、到发时刻与 PIS 接入
 
 **Web 与游戏**
 
